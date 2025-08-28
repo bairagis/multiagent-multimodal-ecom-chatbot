@@ -1,0 +1,70 @@
+{
+  "d6caa32e": {
+    "id": "d6caa32e",
+    "title": "Product Damage Verified",
+    "description": "Product damage verified by specialist. Detection result: YES Customer reported: here is the additional photo of the broken bottles",
+    "priority": "medium",
+    "status": "open",
+    "customer_info": {
+      "name": "",
+      "email": "",
+      "phone": ""
+    },
+    "created_at": "2025-08-27T17:56:27.197594",
+    "updated_at": "2025-08-27T17:56:27.197594",
+    "assigned_agent": null,
+    "resolution_notes": null,
+    "estimated_resolution": "2025-08-28T17:56:27.197594"
+  },
+  "7d9f68a2": {
+    "id": "7d9f68a2",
+    "title": "Product Damage Verified",
+    "description": "Product damage verified by specialist. Detection result: YES. The shoe shows visible damage with a significant separation along the sole, indicating a break or defect that affects its functionality. Customer reported: the product is damaged . raise refund",
+    "priority": "medium",
+    "status": "open",
+    "customer_info": {
+      "name": "",
+      "email": "",
+      "phone": ""
+    },
+    "created_at": "2025-08-27T20:08:01.783187",
+    "updated_at": "2025-08-27T20:08:01.783187",
+    "assigned_agent": null,
+    "resolution_notes": null,
+    "estimated_resolution": "2025-08-28T20:08:01.783187"
+  },
+  "fa7a2ff6": {
+    "id": "fa7a2ff6",
+    "title": "Product Damage Verified",
+    "description": "Product damage verified by specialist. Detection result: YES. The bottle is damaged as the cap is broken and detached, indicating a defect that affects its functionality. Customer reported: this product is good ?",
+    "priority": "medium",
+    "status": "open",
+    "customer_info": {
+      "name": "Sudip",
+      "email": "sudip@gmail.com",
+      "phone": "67548798"
+    },
+    "created_at": "2025-08-27T20:11:17.819670",
+    "updated_at": "2025-08-27T20:11:17.819670",
+    "assigned_agent": null,
+    "resolution_notes": null,
+    "estimated_resolution": "2025-08-28T20:11:17.819670"
+  },
+  "700776b2": {
+    "id": "700776b2",
+    "title": "Product Damage Verified",
+    "description": "Product damage verified by specialist. Detection result: YES. The bottle is damaged as the cap is broken and detached, which affects its usability. Customer reported: hi",
+    "priority": "medium",
+    "status": "open",
+    "customer_info": {
+      "name": "Sudip",
+      "email": "sudip@gmail.com",
+      "phone": "67548798"
+    },
+    "created_at": "2025-08-27T20:12:03.276237",
+    "updated_at": "2025-08-27T20:12:03.276237",
+    "assigned_agent": null,
+    "resolution_notes": null,
+    "estimated_resolution": "2025-08-28T20:12:03.276237"
+  }
+}
